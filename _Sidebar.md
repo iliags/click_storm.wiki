@@ -1,3 +1,3 @@
-[Home](./Home.md)
-[Getting Started](./GettingStarted.md)
-[Scripting](./Scripting.md)
+1. [Home](./Home.md)
+1. [Getting Started](./GettingStarted.md)
+1. [Scripting](./Scripting.md)
