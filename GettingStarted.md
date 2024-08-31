@@ -34,4 +34,35 @@ Starts or stops the clicker.
 
 ## Script Mode
 
-WIP
+There are two ways to write scripts, first is to use the built-in script editor, second is to use [VSCode](https://code.visualstudio.com/).
+
+### Built-In Editor
+
+![Screenshot](./images/ScreenshotScripting.png)
+
+#### 1. Top Bar
+
+- New: Create a new script
+- Open: Open a file from disk
+- Reload: Reloads the current script from disk
+- Save: Saves the file to disk
+
+#### 2. Script
+
+Type the script here. Common code writing features are not available, but it does have limited highlighting.
+
+#### 3. Misc Tools
+
+Miscellaneous tools to help with development, currently only displays the mouse position.
+
+#### 4. Log
+
+Script output and errors will appear here.
+
+### VSCode
+
+Install [VSCode](https://code.visualstudio.com/), install the Rhai Language extension (see screenshot), and download the click storm [definition file](https://github.com/iliags/click_storm/blob/main/scripts/click_storm_api.d.rhai) (right-click on the link, save target as).
+
+![Screenshot](./images/ScreenshotRhaiVSCode.png)
+
+Place the definition file in the same folder as the script you will be working on for the Rhai extension to automatically load it when you write the script. VSCode contains common code writing capabilities (auto-complete, better input handling, etc.) and is currently recommended over the built-in editor. The example script was written using the built-in editor to ensure it's usable.
