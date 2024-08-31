@@ -1,6 +1,6 @@
 # Scripting
 
-Click Storm embeds [Rhai](https://rhai.rs/book/language/) as the scripting language for custom input manipulation. It is a JavaScript-like language and has a lot of features out of the box; click storm has an API which is accessed in Rhai.
+Click Storm embeds [Rhai](https://rhai.rs/book/language/) as the scripting language for custom input manipulation. It is a language which is like a mix of JavaScript and Rust; click storm has an API which is accessed in Rhai.
 
 ## Click Storm API
 

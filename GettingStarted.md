@@ -36,6 +36,8 @@ Starts or stops the clicker.
 
 There are two ways to write scripts, first is to use the built-in script editor, second is to use [VSCode](https://code.visualstudio.com/).
 
+An example script can be found [here](https://github.com/iliags/click_storm/blob/main/scripts/example.rhai).
+
 ### Built-In Editor
 
 ![Screenshot](./images/ScreenshotScripting.png)
